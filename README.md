@@ -43,6 +43,7 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
 - 🎤 **[Citadel Summer School 2026](https://www.citadel.edu/summer-school/)** — Presentation on maritime cybersecurity. Tallinn, Jul 2026
 - 🎤 **[DEF CON 34](https://maritimehackingvillage.com/dc34)** — "Shipcrawler: Automated Maritime OSINT" at the Maritime Hacking Village. Las Vegas, Aug 2026
 - 🎤 **[NordPIANC Meeting](https://www.pianc.org/nordpianc-meetings/)** — ShipCrawler presentation. Tallinn, Sep 2026
+- 🎤 **[Nordic-Baltic Security Summit 2026](https://nbss.ee/)** — "The Maritime Blind Spot: Preemptive Cyber Defence for a Critical Domain", Case Study track. Tallinn, Sep 2026
 - 🎤 **[European Cyber Week 2026](https://www.european-cyber-week.eu/)** — Maritime cyber sessions and M-SOC research exchange. Rennes, Nov 2026
 - 🎤 **[Black Hat Europe 2026 Arsenal](https://europe-arsenal-cfp.blackhat.com/)** — ShipCrawler demo. London, Dec 2026
 - 🎤 **[Black Hat Middle East 2026 Arsenal](https://bhmea2026.awardsplatform.com/)** — ShipCrawler demo. Riyadh, Dec 2026
