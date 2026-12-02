@@ -8,7 +8,7 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
 
 > Tallinn · HPC · OSINT · Maritime cyber · Open-source
 
-[Notebook](https://notes.oversight.ee/) · [Haris Docs](https://haris.oversight.ee/) · [LinkedIn](https://linkedin.com/in/ahmdngi) · [Email](mailto:ahmed@ahmdngi.io)
+[Notebook](https://notes.oversight.ee/) · [Haris Docs](https://haris.oversight.ee/) · [LinkedIn](https://linkedin.com/in/ahmdngi)
 
 ## Current Focus
 - PhD research in Maritime Cybersecurity at TalTech Estonian Maritime Academy
@@ -37,15 +37,16 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
 
 ## Conferences & Speaking
 - 🎤 **[CyberHOT Summer School 2024](https://sites.google.com/cyberhot.eu/cyberhot2024/programme)** — Co-trainer: "Weaponization of OSINT" for OT. Athens, Sep 2024
-- 🎤 **[CYBERUS Winter School 2025](https://master-cyberus.eu/programme/overview#:~:text=WINTER%20SCHOOL%20AT%20TALTECH%20(ESTONIA))** — Winter school at TalTech. Tallinn, Jan 2025
 - 🎤 **[KOMAREC 2025 / Kotka Maritime Conference](https://www.linkedin.com/posts/ahmdngi_komarec2025-komarec2025-kotkamaritimeconference-activity-7391157225748156417-AUEC)** — Maritime research presentation. Kotka, Oct 2025
 - 🎤 **[The Citadel Summer School 2025](https://www.linkedin.com/posts/ahmdngi_maritimesecurity-osint-msoc-activity-7354161755008155650-3vpc)** — M-SOC research presentation. Tallinn, Jul 2025
 - 🎤 **[ISC High Performance 2026](https://isc-hpc.com/)** — HPC cybersecurity. Hamburg, Jun 2026
 - 🎤 **[Citadel Summer School 2026](https://www.citadel.edu/summer-school/)** — Presentation on maritime cybersecurity. Tallinn, Jul 2026
-- 🎤 **[DEF CON 34](https://defcon.org/)** — Maritime security talk. Las Vegas, Aug 2026
+- 🎤 **[DEF CON 34](https://maritimehackingvillage.com/dc34)** — "Shipcrawler: Automated Maritime OSINT" at the Maritime Hacking Village. Las Vegas, Aug 2026
 - 🎤 **[NordPIANC Meeting](https://www.pianc.org/nordpianc-meetings/)** — ShipCrawler presentation. Tallinn, Sep 2026
+- 🎤 **[European Cyber Week 2026](https://www.european-cyber-week.eu/)** — Maritime cyber sessions and M-SOC research exchange. Rennes, Nov 2026
 - 🎤 **[Black Hat Europe 2026 Arsenal](https://europe-arsenal-cfp.blackhat.com/)** — ShipCrawler demo. London, Dec 2026
 - 🎤 **[Black Hat Middle East 2026 Arsenal](https://bhmea2026.awardsplatform.com/)** — ShipCrawler demo. Riyadh, Dec 2026
+- 🎤 **[Cloud Tech Tallinn 2027](https://cloudtechtallinn.com/)** — ShipCrawler agent swarm, Real-World Agentic track. Tallinn, Feb 2027
 
 ## Publications
 - 📄 **A Proactive Defense: An Open-Source Intelligence (OSINT) Framework for Maritime Cybersecurity** — *IEEE Access*, Vol. 14, 2026
