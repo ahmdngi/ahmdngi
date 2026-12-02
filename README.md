@@ -35,8 +35,9 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
 
 ## Conferences & Speaking
 - 🎤 **[CyberHOT Summer School 2024](https://sites.google.com/cyberhot.eu/cyberhot2024/programme)** — Co-trainer: "Weaponization of OSINT" for OT. Athens, Sep 2024
-- 🎤 **[KOMAREC 2025 / Kotka Maritime Conference](https://www.linkedin.com/posts/ahmdngi_komarec2025-komarec2025-kotkamaritimeconference-activity-7391157225748156417-AUEC)** — Maritime research presentation. Kotka, Oct 2025
+- 🎤 **[TransNav 2025](https://transnav2025.umg.edu.pl/)** — "Maritime Security Operations Center (M-SOC): Systematic Literature Review, Research Gaps and Future Areas to Investigate", Session B3 Safety at Sea. Gdynia, Jun 2025
 - 🎤 **[The Citadel Summer School 2025](https://www.linkedin.com/posts/ahmdngi_maritimesecurity-osint-msoc-activity-7354161755008155650-3vpc)** — M-SOC research presentation. Tallinn, Jul 2025
+- 🎤 **[KOMAREC 2025 / Kotka Maritime Conference](https://www.linkedin.com/posts/ahmdngi_komarec2025-komarec2025-kotkamaritimeconference-activity-7391157225748156417-AUEC)** — Maritime research presentation. Kotka, Oct 2025
 - 🎤 **[ISC High Performance 2026](https://isc-hpc.com/)** — HPC cybersecurity. Hamburg, Jun 2026
 - 🎤 **[Citadel Summer School 2026](https://www.citadel.edu/summer-school/)** — Presentation on maritime cybersecurity. Tallinn, Jul 2026
 - 🎤 **[DEF CON 34](https://maritimehackingvillage.com/dc34)** — "Shipcrawler: Automated Maritime OSINT" at the Maritime Hacking Village. Las Vegas, Aug 2026
