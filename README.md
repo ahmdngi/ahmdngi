@@ -62,7 +62,7 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
   <img alt="GitHub stats: total stars, commits, pull requests, issues and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmdngi&theme=default">
 </picture>
 
-![Total stars](https://img.shields.io/github/stars/ahmdngi?style=flat-square&label=total+stars) ![Followers](https://img.shields.io/github/followers/ahmdngi?style=flat-square)
+![Followers](https://img.shields.io/github/followers/ahmdngi?style=flat-square)
 
 ## Research Interests
 - Maritime Security Operations Centers (M-SOC)
