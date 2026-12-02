@@ -1,8 +1,6 @@
 # Ahmed Nagi Nasr
 
 ![Profile views](https://komarev.com/ghpvc/?username=ahmdngi&style=flat-square&color=blue)
-![GitHub stats](https://img.shields.io/github/stars/ahmdngi?style=flat-square&label=total+stars)
-![Followers](https://img.shields.io/github/followers/ahmdngi?style=flat-square)
 
 Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure, enterprise storage, and maritime cybersecurity.
 
@@ -45,7 +43,7 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
 - 🎤 **[NordPIANC Meeting](https://www.pianc.org/nordpianc-meetings/)** — ShipCrawler presentation. Tallinn, Sep 2026
 - 🎤 **[Nordic-Baltic Security Summit 2026](https://nbss.ee/)** — "The Maritime Blind Spot: Proactive Cyber Defence for a Critical Domain", Case Study track. Tallinn, Sep 2026
 - 🎤 **[European Cyber Week 2026](https://www.european-cyber-week.eu/)** — Maritime cyber sessions and M-SOC research exchange. Rennes, Nov 2026
-- 🎤 **[Black Hat Europe 2026 Arsenal](https://europe-arsenal-cfp.blackhat.com/)** — ShipCrawler demo. London, Dec 2026
+- 🎤 **[Black Hat Europe 2026 Arsenal](https://europe-arsenal-cfp.blackhat.com/)** — Arsenal Lab talk: "Shipcrawler: AI-Powered Maritime OSINT Platform", 9–10 Dec. London, Dec 2026
 - 🎤 **[Black Hat Middle East 2026 Arsenal](https://bhmea2026.awardsplatform.com/)** — ShipCrawler demo. Riyadh, Dec 2026
 - 🎤 **[Cloud Tech Tallinn 2027](https://cloudtechtallinn.com/)** — ShipCrawler agent swarm, Real-World Agentic track. Tallinn, Feb 2027
 
@@ -59,9 +57,12 @@ Cybersecurity Researcher and System Administrator — HPC, Linux infrastructure,
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Ansible](https://img.shields.io/badge/Ansible-1A1918?style=flat-square&logo=ansible&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-5835CC?style=flat-square&logo=terraform&logoColor=white) ![Packer](https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white) ![OpenStack](https://img.shields.io/badge/OpenStack-f01742?style=flat-square&logo=openstack&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00000f?style=flat-square&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/Postgres-316192?style=flat-square&logo=postgresql&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
 
 ## GitHub Stats
-![Stars earned](https://img.shields.io/github/stars/ahmdngi?style=flat-square&label=stars+earned)
-![Repos](https://img.shields.io/badge/repos-30+-blue?style=flat-square)
-![Contributions](https://img.shields.io/github/commit-activity/m/ahmdngi/ahmdngi?style=flat-square&label=commits)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmdngi&theme=github_dark">
+  <img alt="GitHub stats: total stars, commits, pull requests, issues and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmdngi&theme=default">
+</picture>
+
+![Total stars](https://img.shields.io/github/stars/ahmdngi?style=flat-square&label=total+stars) ![Followers](https://img.shields.io/github/followers/ahmdngi?style=flat-square)
 
 ## Research Interests
 - Maritime Security Operations Centers (M-SOC)
